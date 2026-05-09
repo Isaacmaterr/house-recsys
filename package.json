@@ -1,0 +1,9 @@
+{
+  "name": "ml-tensorflow",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.22.0",
+    "chromadb": "^1.9.2"
+  }
+}

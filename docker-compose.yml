@@ -1,0 +1,30 @@
+services:
+  ml:
+    build: .
+    container_name: ml-tensorflow
+    volumes:
+      - .:/app
+      - /app/node_modules
+    ports:
+      - "9229:9229"
+    command: tail -f /dev/null
+    depends_on:
+      - chromadb
+    networks:
+      - ml-net
+
+  chromadb:
+    image: chromadb/chroma:latest
+    container_name: ml-chromadb
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+    networks:
+      - ml-net
+
+networks:
+  ml-net:
+
+volumes:
+  chroma-data:

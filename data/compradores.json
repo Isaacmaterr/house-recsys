@@ -1,0 +1,2844 @@
+[
+  {
+    "id": 1,
+    "nome": "Lucas Ferreira",
+    "idade": 28,
+    "renda_salarial": 3200.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "80449-4"
+      },
+      {
+        "referencia": "118989-4"
+      },
+      {
+        "referencia": "144391-4"
+      },
+      {
+        "referencia": "107905-4"
+      },
+      {
+        "referencia": "151045-4"
+      },
+      {
+        "referencia": "143359-4"
+      },
+      {
+        "referencia": "118949-4"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Ana Paula Souza",
+    "idade": 34,
+    "renda_salarial": 5800.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "146507-4"
+      },
+      {
+        "referencia": "118988-4"
+      },
+      {
+        "referencia": "84890-4"
+      },
+      {
+        "referencia": "142453-4"
+      },
+      {
+        "referencia": "96940-4"
+      },
+      {
+        "referencia": "143192-4"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Carlos Henrique Lima",
+    "idade": 42,
+    "renda_salarial": 8500.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "132860-4"
+      },
+      {
+        "referencia": "146454-4"
+      },
+      {
+        "referencia": "150789-4"
+      },
+      {
+        "referencia": "81553-4"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Fernanda Oliveira",
+    "idade": 25,
+    "renda_salarial": 2800.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "142938-4"
+      },
+      {
+        "referencia": "134227-4"
+      },
+      {
+        "referencia": "52594-4"
+      },
+      {
+        "referencia": "127051-4"
+      },
+      {
+        "referencia": "111534-4"
+      },
+      {
+        "referencia": "119881-4"
+      },
+      {
+        "referencia": "97756-4"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Roberto Almeida",
+    "idade": 58,
+    "renda_salarial": 6200.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "134459-4"
+      },
+      {
+        "referencia": "102236-4"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Juliana Martins",
+    "idade": 37,
+    "renda_salarial": 14000.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "106618-4"
+      },
+      {
+        "referencia": "135026-4"
+      },
+      {
+        "referencia": "129459-4"
+      },
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "127408-4"
+      },
+      {
+        "referencia": "146699-4"
+      },
+      {
+        "referencia": "142670-4"
+      },
+      {
+        "referencia": "118924-4"
+      },
+      {
+        "referencia": "130792-4"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Marcos Pereira",
+    "idade": 45,
+    "renda_salarial": 7300.0,
+    "tamanho_familia": 5,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148460-4"
+      },
+      {
+        "referencia": "146109-4"
+      },
+      {
+        "referencia": "147485-4"
+      },
+      {
+        "referencia": "132662-4"
+      },
+      {
+        "referencia": "142962-4"
+      },
+      {
+        "referencia": "147282-4"
+      },
+      {
+        "referencia": "150646-4"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Patrícia Gonçalves",
+    "idade": 31,
+    "renda_salarial": 4900.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "125769-4"
+      },
+      {
+        "referencia": "107404-4"
+      },
+      {
+        "referencia": "130334-4"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Rodrigo Nascimento",
+    "idade": 50,
+    "renda_salarial": 28000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "126900-4"
+      },
+      {
+        "referencia": "131259-4"
+      },
+      {
+        "referencia": "99218-4"
+      },
+      {
+        "referencia": "143097-4"
+      },
+      {
+        "referencia": "27572-4"
+      },
+      {
+        "referencia": "111777-4"
+      },
+      {
+        "referencia": "101076-4"
+      },
+      {
+        "referencia": "143437-4"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Cristina Barbosa",
+    "idade": 39,
+    "renda_salarial": 4100.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "120001-4"
+      },
+      {
+        "referencia": "148145-4"
+      },
+      {
+        "referencia": "132736-4"
+      },
+      {
+        "referencia": "145435-4"
+      },
+      {
+        "referencia": "125882-4"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Eduardo Santos",
+    "idade": 55,
+    "renda_salarial": 35000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "142989-4"
+      },
+      {
+        "referencia": "153617-4"
+      },
+      {
+        "referencia": "145960-4"
+      },
+      {
+        "referencia": "108987-4"
+      },
+      {
+        "referencia": "17514-4"
+      },
+      {
+        "referencia": "142713-4"
+      },
+      {
+        "referencia": "119128-4"
+      },
+      {
+        "referencia": "127376-4"
+      },
+      {
+        "referencia": "144272-4"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Vanessa Costa",
+    "idade": 33,
+    "renda_salarial": 9800.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148409-4"
+      },
+      {
+        "referencia": "129095-4"
+      },
+      {
+        "referencia": "150938-4"
+      },
+      {
+        "referencia": "128897-4"
+      },
+      {
+        "referencia": "109322-4"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Felipe Carvalho",
+    "idade": 48,
+    "renda_salarial": 22000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "151295-4"
+      },
+      {
+        "referencia": "144017-4"
+      },
+      {
+        "referencia": "147724-4"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Simone Ribeiro",
+    "idade": 30,
+    "renda_salarial": 2600.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "135027-4"
+      },
+      {
+        "referencia": "150996-4"
+      },
+      {
+        "referencia": "100692-4"
+      },
+      {
+        "referencia": "154288-4"
+      },
+      {
+        "referencia": "154474-4"
+      },
+      {
+        "referencia": "129532-4"
+      },
+      {
+        "referencia": "106633-4"
+      },
+      {
+        "referencia": "145898-4"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "André Teixeira",
+    "idade": 43,
+    "renda_salarial": 6000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "126629-4"
+      },
+      {
+        "referencia": "119138-4"
+      },
+      {
+        "referencia": "17973-4"
+      },
+      {
+        "referencia": "145781-4"
+      },
+      {
+        "referencia": "51581-4"
+      },
+      {
+        "referencia": "131907-4"
+      },
+      {
+        "referencia": "125214-4"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Bianca Rocha",
+    "idade": 36,
+    "renda_salarial": 18500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "134491-4"
+      },
+      {
+        "referencia": "24420-4"
+      },
+      {
+        "referencia": "109444-4"
+      },
+      {
+        "referencia": "126872-4"
+      },
+      {
+        "referencia": "143384-4"
+      },
+      {
+        "referencia": "132346-4"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Leandro Mendes",
+    "idade": 41,
+    "renda_salarial": 7100.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "132480-4"
+      },
+      {
+        "referencia": "127448-4"
+      },
+      {
+        "referencia": "96438-4"
+      },
+      {
+        "referencia": "111386-4"
+      },
+      {
+        "referencia": "144557-4"
+      },
+      {
+        "referencia": "20939-4"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Tatiane Freitas",
+    "idade": 27,
+    "renda_salarial": 3800.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "147038-4"
+      },
+      {
+        "referencia": "125584-4"
+      },
+      {
+        "referencia": "142715-4"
+      },
+      {
+        "referencia": "127102-4"
+      },
+      {
+        "referencia": "131569-4"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Gustavo Araújo",
+    "idade": 46,
+    "renda_salarial": 16000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "146903-4"
+      },
+      {
+        "referencia": "149078-4"
+      },
+      {
+        "referencia": "143523-4"
+      },
+      {
+        "referencia": "132327-4"
+      },
+      {
+        "referencia": "131491-4"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Mariana Campos",
+    "idade": 38,
+    "renda_salarial": 10500.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "154050-4"
+      },
+      {
+        "referencia": "133577-4"
+      },
+      {
+        "referencia": "145616-4"
+      },
+      {
+        "referencia": "154441-4"
+      },
+      {
+        "referencia": "148584-4"
+      },
+      {
+        "referencia": "147847-4"
+      },
+      {
+        "referencia": "129346-4"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Diego Nunes",
+    "idade": 29,
+    "renda_salarial": 4300.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "132860-4"
+      },
+      {
+        "referencia": "94382-4"
+      },
+      {
+        "referencia": "119821-4"
+      },
+      {
+        "referencia": "128491-4"
+      },
+      {
+        "referencia": "154297-4"
+      },
+      {
+        "referencia": "134902-4"
+      },
+      {
+        "referencia": "118878-4"
+      },
+      {
+        "referencia": "135026-4"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Priscila Duarte",
+    "idade": 44,
+    "renda_salarial": 12700.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148460-4"
+      },
+      {
+        "referencia": "126629-4"
+      },
+      {
+        "referencia": "27557-4"
+      },
+      {
+        "referencia": "143674-4"
+      },
+      {
+        "referencia": "107911-4"
+      },
+      {
+        "referencia": "17973-4"
+      },
+      {
+        "referencia": "118600-4"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Thiago Moreira",
+    "idade": 52,
+    "renda_salarial": 19500.0,
+    "tamanho_familia": 5,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "150977-4"
+      },
+      {
+        "referencia": "127235-4"
+      },
+      {
+        "referencia": "134625-4"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Camila Azevedo",
+    "idade": 26,
+    "renda_salarial": 3100.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "142938-4"
+      },
+      {
+        "referencia": "107591-4"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Rafael Pinto",
+    "idade": 35,
+    "renda_salarial": 8900.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "120001-4"
+      },
+      {
+        "referencia": "22328-4"
+      },
+      {
+        "referencia": "130707-4"
+      },
+      {
+        "referencia": "142555-4"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Larissa Vieira",
+    "idade": 40,
+    "renda_salarial": 6700.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "106618-4"
+      },
+      {
+        "referencia": "125415-4"
+      },
+      {
+        "referencia": "131541-4"
+      },
+      {
+        "referencia": "146716-4"
+      },
+      {
+        "referencia": "81971-4"
+      },
+      {
+        "referencia": "145984-4"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Bruno Cavalcante",
+    "idade": 60,
+    "renda_salarial": 31000.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "145960-4"
+      },
+      {
+        "referencia": "153617-4"
+      },
+      {
+        "referencia": "125941-4"
+      },
+      {
+        "referencia": "134391-4"
+      },
+      {
+        "referencia": "128736-4"
+      },
+      {
+        "referencia": "118871-4"
+      },
+      {
+        "referencia": "127070-4"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Amanda Fonseca",
+    "idade": 32,
+    "renda_salarial": 5400.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "80449-4"
+      },
+      {
+        "referencia": "154534-4"
+      },
+      {
+        "referencia": "148302-4"
+      },
+      {
+        "referencia": "106735-4"
+      },
+      {
+        "referencia": "146183-4"
+      },
+      {
+        "referencia": "148956-4"
+      },
+      {
+        "referencia": "154297-4"
+      },
+      {
+        "referencia": "147129-4"
+      },
+      {
+        "referencia": "127846-4"
+      },
+      {
+        "referencia": "131509-4"
+      },
+      {
+        "referencia": "134648-4"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Renato Correia",
+    "idade": 47,
+    "renda_salarial": 24000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "151295-4"
+      },
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "107463-4"
+      },
+      {
+        "referencia": "102683-4"
+      },
+      {
+        "referencia": "147713-4"
+      },
+      {
+        "referencia": "134545-4"
+      },
+      {
+        "referencia": "151061-4"
+      },
+      {
+        "referencia": "146501-4"
+      },
+      {
+        "referencia": "148792-4"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Isabela Monteiro",
+    "idade": 23,
+    "renda_salarial": 2300.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "135027-4"
+      },
+      {
+        "referencia": "148760-4"
+      },
+      {
+        "referencia": "148768-4"
+      },
+      {
+        "referencia": "151058-4"
+      },
+      {
+        "referencia": "132669-4"
+      },
+      {
+        "referencia": "134303-4"
+      },
+      {
+        "referencia": "147710-4"
+      },
+      {
+        "referencia": "111622-4"
+      },
+      {
+        "referencia": "148500-4"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Fábio Ramos",
+    "idade": 53,
+    "renda_salarial": 17200.0,
+    "tamanho_familia": 5,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "146507-4"
+      },
+      {
+        "referencia": "109873-4"
+      },
+      {
+        "referencia": "147144-4"
+      },
+      {
+        "referencia": "102058-4"
+      },
+      {
+        "referencia": "135079-4"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Natália Cunha",
+    "idade": 36,
+    "renda_salarial": 7600.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148409-4"
+      },
+      {
+        "referencia": "135026-4"
+      },
+      {
+        "referencia": "147291-4"
+      },
+      {
+        "referencia": "21004-4"
+      },
+      {
+        "referencia": "144728-4"
+      },
+      {
+        "referencia": "110476-4"
+      },
+      {
+        "referencia": "105571-4"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Henrique Melo",
+    "idade": 49,
+    "renda_salarial": 13300.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "126900-4"
+      },
+      {
+        "referencia": "21004-4"
+      },
+      {
+        "referencia": "133460-4"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Aline Machado",
+    "idade": 31,
+    "renda_salarial": 4700.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "132480-4"
+      },
+      {
+        "referencia": "130653-4"
+      },
+      {
+        "referencia": "129947-4"
+      },
+      {
+        "referencia": "143444-4"
+      },
+      {
+        "referencia": "148182-4"
+      },
+      {
+        "referencia": "154655-4"
+      },
+      {
+        "referencia": "154479-4"
+      },
+      {
+        "referencia": "127255-4"
+      },
+      {
+        "referencia": "27557-4"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "Victor Sousa",
+    "idade": 27,
+    "renda_salarial": 3600.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "147038-4"
+      },
+      {
+        "referencia": "154466-4"
+      },
+      {
+        "referencia": "147144-4"
+      },
+      {
+        "referencia": "135074-4"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Mônica Lopes",
+    "idade": 57,
+    "renda_salarial": 29500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "142989-4"
+      },
+      {
+        "referencia": "149078-4"
+      },
+      {
+        "referencia": "134391-4"
+      },
+      {
+        "referencia": "127234-4"
+      },
+      {
+        "referencia": "106735-4"
+      },
+      {
+        "referencia": "151326-4"
+      },
+      {
+        "referencia": "129459-4"
+      },
+      {
+        "referencia": "134952-4"
+      },
+      {
+        "referencia": "142758-4"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Jonathan Gomes",
+    "idade": 34,
+    "renda_salarial": 6100.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "24420-4"
+      },
+      {
+        "referencia": "103165-4"
+      },
+      {
+        "referencia": "107825-4"
+      },
+      {
+        "referencia": "147162-4"
+      },
+      {
+        "referencia": "132736-4"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Débora Cardoso",
+    "idade": 42,
+    "renda_salarial": 11000.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "134491-4"
+      },
+      {
+        "referencia": "154050-4"
+      },
+      {
+        "referencia": "154689-4"
+      },
+      {
+        "referencia": "96273-4"
+      },
+      {
+        "referencia": "147282-4"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Alexandre Borges",
+    "idade": 63,
+    "renda_salarial": 38000.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "146903-4"
+      },
+      {
+        "referencia": "148302-4"
+      },
+      {
+        "referencia": "131469-4"
+      },
+      {
+        "referencia": "148300-4"
+      },
+      {
+        "referencia": "102670-4"
+      },
+      {
+        "referencia": "143375-4"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Letícia Andrade",
+    "idade": 28,
+    "renda_salarial": 5200.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "125769-4"
+      },
+      {
+        "referencia": "144735-4"
+      },
+      {
+        "referencia": "133370-4"
+      },
+      {
+        "referencia": "142847-4"
+      },
+      {
+        "referencia": "127473-4"
+      },
+      {
+        "referencia": "128083-4"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Sabrina Ferraz",
+    "idade": 26,
+    "renda_salarial": 2100.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "80449-4"
+      },
+      {
+        "referencia": "118900-4"
+      },
+      {
+        "referencia": "106316-4"
+      },
+      {
+        "referencia": "98848-4"
+      },
+      {
+        "referencia": "110945-4"
+      },
+      {
+        "referencia": "109568-4"
+      },
+      {
+        "referencia": "154756-4"
+      },
+      {
+        "referencia": "131093-4"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Paulo Drummond",
+    "idade": 31,
+    "renda_salarial": 2400.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "142938-4"
+      },
+      {
+        "referencia": "132003-4"
+      },
+      {
+        "referencia": "148515-4"
+      },
+      {
+        "referencia": "132351-4"
+      },
+      {
+        "referencia": "154113-4"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Elaine Sousa",
+    "idade": 24,
+    "renda_salarial": 1900.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "80449-4"
+      },
+      {
+        "referencia": "145810-4"
+      },
+      {
+        "referencia": "147084-4"
+      },
+      {
+        "referencia": "96871-4"
+      },
+      {
+        "referencia": "86912-4"
+      },
+      {
+        "referencia": "86908-4"
+      },
+      {
+        "referencia": "130250-4"
+      },
+      {
+        "referencia": "153586-4"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "Marcos Villela",
+    "idade": 35,
+    "renda_salarial": 2700.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "142938-4"
+      },
+      {
+        "referencia": "147518-4"
+      },
+      {
+        "referencia": "119751-4"
+      },
+      {
+        "referencia": "118965-4"
+      },
+      {
+        "referencia": "107294-4"
+      },
+      {
+        "referencia": "82934-4"
+      },
+      {
+        "referencia": "109520-4"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Cíntia Nogueira",
+    "idade": 29,
+    "renda_salarial": 3100.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "126629-4"
+      },
+      {
+        "referencia": "143504-4"
+      },
+      {
+        "referencia": "107171-4"
+      },
+      {
+        "referencia": "144470-4"
+      },
+      {
+        "referencia": "146638-4"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Reginaldo Paiva",
+    "idade": 40,
+    "renda_salarial": 3400.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "132480-4"
+      },
+      {
+        "referencia": "127378-4"
+      },
+      {
+        "referencia": "154476-4"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Joice Tavares",
+    "idade": 33,
+    "renda_salarial": 2900.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "147038-4"
+      },
+      {
+        "referencia": "127316-4"
+      },
+      {
+        "referencia": "96434-4"
+      },
+      {
+        "referencia": "107208-4"
+      },
+      {
+        "referencia": "109872-4"
+      },
+      {
+        "referencia": "132022-4"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Sérgio Albuquerque",
+    "idade": 45,
+    "renda_salarial": 3600.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "135027-4"
+      },
+      {
+        "referencia": "145796-4"
+      },
+      {
+        "referencia": "132926-4"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Nilza Prado",
+    "idade": 52,
+    "renda_salarial": 3200.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "125769-4"
+      },
+      {
+        "referencia": "129264-4"
+      },
+      {
+        "referencia": "118974-4"
+      },
+      {
+        "referencia": "127270-4"
+      },
+      {
+        "referencia": "154476-4"
+      },
+      {
+        "referencia": "128889-4"
+      },
+      {
+        "referencia": "109569-4"
+      },
+      {
+        "referencia": "31975-4"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Willian Castro",
+    "idade": 28,
+    "renda_salarial": 2600.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "135026-4"
+      },
+      {
+        "referencia": "146106-4"
+      },
+      {
+        "referencia": "150501-4"
+      },
+      {
+        "referencia": "151032-4"
+      },
+      {
+        "referencia": "148018-4"
+      },
+      {
+        "referencia": "127437-4"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Rosângela Batista",
+    "idade": 38,
+    "renda_salarial": 3800.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "120001-4"
+      },
+      {
+        "referencia": "127590-4"
+      },
+      {
+        "referencia": "133743-4"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Fausto Queiroz",
+    "idade": 47,
+    "renda_salarial": 4200.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "154050-4"
+      },
+      {
+        "referencia": "131541-4"
+      },
+      {
+        "referencia": "143926-4"
+      },
+      {
+        "referencia": "130086-4"
+      },
+      {
+        "referencia": "135369-4"
+      },
+      {
+        "referencia": "132566-4"
+      },
+      {
+        "referencia": "99887-4"
+      },
+      {
+        "referencia": "142687-4"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "nome": "Kelvin Dias",
+    "idade": 30,
+    "renda_salarial": 3900.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "146507-4"
+      },
+      {
+        "referencia": "154308-4"
+      },
+      {
+        "referencia": "127204-4"
+      },
+      {
+        "referencia": "104368-4"
+      },
+      {
+        "referencia": "127774-4"
+      },
+      {
+        "referencia": "131093-4"
+      },
+      {
+        "referencia": "127976-4"
+      },
+      {
+        "referencia": "151067-4"
+      },
+      {
+        "referencia": "151636-4"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "nome": "Vera Nascimento",
+    "idade": 55,
+    "renda_salarial": 4500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "120001-4"
+      },
+      {
+        "referencia": "132510-4"
+      },
+      {
+        "referencia": "146888-4"
+      },
+      {
+        "referencia": "145110-4"
+      },
+      {
+        "referencia": "143780-4"
+      },
+      {
+        "referencia": "154630-4"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "nome": "Davi Cunha",
+    "idade": 22,
+    "renda_salarial": 2200.0,
+    "tamanho_familia": 1,
+    "quantidade_carros": 0,
+    "casas_compradas": [
+      {
+        "referencia": "80449-4"
+      },
+      {
+        "referencia": "143522-4"
+      },
+      {
+        "referencia": "151188-4"
+      },
+      {
+        "referencia": "130786-4"
+      },
+      {
+        "referencia": "105085-4"
+      },
+      {
+        "referencia": "91207-4"
+      },
+      {
+        "referencia": "154482-4"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Tânia Rezende",
+    "idade": 43,
+    "renda_salarial": 4100.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "154050-4"
+      },
+      {
+        "referencia": "146567-4"
+      },
+      {
+        "referencia": "148277-4"
+      },
+      {
+        "referencia": "142995-4"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Osvaldo Braga",
+    "idade": 61,
+    "renda_salarial": 3700.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "135027-4"
+      },
+      {
+        "referencia": "154968-4"
+      },
+      {
+        "referencia": "132154-4"
+      },
+      {
+        "referencia": "131474-4"
+      },
+      {
+        "referencia": "150862-4"
+      },
+      {
+        "referencia": "131719-4"
+      },
+      {
+        "referencia": "127590-4"
+      },
+      {
+        "referencia": "154087-4"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Gisele Pimentel",
+    "idade": 34,
+    "renda_salarial": 3300.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "126629-4"
+      },
+      {
+        "referencia": "131701-4"
+      },
+      {
+        "referencia": "134766-4"
+      },
+      {
+        "referencia": "147316-4"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Adilson Farias",
+    "idade": 48,
+    "renda_salarial": 4700.0,
+    "tamanho_familia": 5,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "146507-4"
+      },
+      {
+        "referencia": "145401-4"
+      },
+      {
+        "referencia": "148010-4"
+      },
+      {
+        "referencia": "143872-4"
+      },
+      {
+        "referencia": "146632-4"
+      },
+      {
+        "referencia": "148302-4"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "Miriam Santana",
+    "idade": 37,
+    "renda_salarial": 3500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "132480-4"
+      },
+      {
+        "referencia": "128896-4"
+      },
+      {
+        "referencia": "145589-4"
+      },
+      {
+        "referencia": "96136-4"
+      },
+      {
+        "referencia": "148258-4"
+      },
+      {
+        "referencia": "132736-4"
+      },
+      {
+        "referencia": "145336-4"
+      },
+      {
+        "referencia": "146623-4"
+      },
+      {
+        "referencia": "143710-4"
+      },
+      {
+        "referencia": "85696-4"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "nome": "Édson Meira",
+    "idade": 41,
+    "renda_salarial": 6800.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "144766-4"
+      },
+      {
+        "referencia": "129421-4"
+      },
+      {
+        "referencia": "132377-4"
+      },
+      {
+        "referencia": "125773-4"
+      },
+      {
+        "referencia": "126653-4"
+      },
+      {
+        "referencia": "150951-4"
+      },
+      {
+        "referencia": "120226-4"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "nome": "Clarice Vasconcelos",
+    "idade": 36,
+    "renda_salarial": 7500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "132111-4"
+      },
+      {
+        "referencia": "148409-4"
+      },
+      {
+        "referencia": "130047-4"
+      },
+      {
+        "referencia": "96209-4"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "nome": "Norberto Lima",
+    "idade": 50,
+    "renda_salarial": 8900.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "132860-4"
+      },
+      {
+        "referencia": "128526-4"
+      },
+      {
+        "referencia": "143218-4"
+      },
+      {
+        "referencia": "132682-4"
+      },
+      {
+        "referencia": "134973-4"
+      },
+      {
+        "referencia": "128593-4"
+      },
+      {
+        "referencia": "106735-4"
+      },
+      {
+        "referencia": "129022-4"
+      },
+      {
+        "referencia": "89490-4"
+      },
+      {
+        "referencia": "146650-4"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "nome": "Adriana Luz",
+    "idade": 44,
+    "renda_salarial": 9700.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148460-4"
+      },
+      {
+        "referencia": "119296-4"
+      },
+      {
+        "referencia": "78575-4"
+      },
+      {
+        "referencia": "128860-4"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "nome": "Ronaldo Matos",
+    "idade": 39,
+    "renda_salarial": 8200.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "132860-4"
+      },
+      {
+        "referencia": "147589-4"
+      },
+      {
+        "referencia": "135081-4"
+      },
+      {
+        "referencia": "144467-4"
+      },
+      {
+        "referencia": "150640-4"
+      },
+      {
+        "referencia": "127976-4"
+      },
+      {
+        "referencia": "96288-4"
+      },
+      {
+        "referencia": "151620-4"
+      },
+      {
+        "referencia": "144334-4"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "nome": "Suelen Corrêa",
+    "idade": 32,
+    "renda_salarial": 7100.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148460-4"
+      },
+      {
+        "referencia": "133447-4"
+      },
+      {
+        "referencia": "128973-4"
+      },
+      {
+        "referencia": "144944-4"
+      },
+      {
+        "referencia": "144557-4"
+      },
+      {
+        "referencia": "101076-4"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "nome": "Hélio Barros",
+    "idade": 54,
+    "renda_salarial": 11200.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "132860-4"
+      },
+      {
+        "referencia": "143325-4"
+      },
+      {
+        "referencia": "134915-4"
+      },
+      {
+        "referencia": "134380-4"
+      },
+      {
+        "referencia": "146517-4"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "nome": "Sônia Alves",
+    "idade": 46,
+    "renda_salarial": 6300.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "119182-4"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "nome": "Antônio Menezes",
+    "idade": 58,
+    "renda_salarial": 9100.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148460-4"
+      },
+      {
+        "referencia": "111323-4"
+      },
+      {
+        "referencia": "146377-4"
+      },
+      {
+        "referencia": "130588-4"
+      },
+      {
+        "referencia": "143340-4"
+      },
+      {
+        "referencia": "154683-4"
+      },
+      {
+        "referencia": "134380-4"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "nome": "Juliene Rocha",
+    "idade": 27,
+    "renda_salarial": 5800.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "154166-4"
+      },
+      {
+        "referencia": "130937-4"
+      },
+      {
+        "referencia": "109619-4"
+      },
+      {
+        "referencia": "22922-4"
+      },
+      {
+        "referencia": "132327-4"
+      },
+      {
+        "referencia": "153591-4"
+      },
+      {
+        "referencia": "151031-4"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "nome": "Celso Aguiar",
+    "idade": 49,
+    "renda_salarial": 14500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "106618-4"
+      },
+      {
+        "referencia": "97481-4"
+      },
+      {
+        "referencia": "119180-4"
+      },
+      {
+        "referencia": "111356-4"
+      },
+      {
+        "referencia": "144848-4"
+      },
+      {
+        "referencia": "96030-4"
+      },
+      {
+        "referencia": "144734-4"
+      },
+      {
+        "referencia": "106950-4"
+      },
+      {
+        "referencia": "102701-4"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "nome": "Patrícia Evaristo",
+    "idade": 42,
+    "renda_salarial": 13200.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "148409-4"
+      },
+      {
+        "referencia": "118785-4"
+      },
+      {
+        "referencia": "103115-4"
+      },
+      {
+        "referencia": "109812-4"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "nome": "Reinaldo Souza",
+    "idade": 56,
+    "renda_salarial": 16800.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "126900-4"
+      },
+      {
+        "referencia": "128198-4"
+      },
+      {
+        "referencia": "151049-4"
+      },
+      {
+        "referencia": "105526-4"
+      },
+      {
+        "referencia": "144418-4"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "nome": "Carla Muniz",
+    "idade": 38,
+    "renda_salarial": 13700.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "145960-4"
+      },
+      {
+        "referencia": "126168-4"
+      },
+      {
+        "referencia": "129489-4"
+      },
+      {
+        "referencia": "107297-4"
+      },
+      {
+        "referencia": "103429-4"
+      },
+      {
+        "referencia": "111675-4"
+      },
+      {
+        "referencia": "151077-4"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "nome": "Márcio Esteves",
+    "idade": 45,
+    "renda_salarial": 15300.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "153617-4"
+      },
+      {
+        "referencia": "132605-4"
+      },
+      {
+        "referencia": "128580-4"
+      },
+      {
+        "referencia": "154355-4"
+      },
+      {
+        "referencia": "119058-4"
+      },
+      {
+        "referencia": "134225-4"
+      },
+      {
+        "referencia": "110722-4"
+      },
+      {
+        "referencia": "130057-4"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "nome": "Elisa Fernandes",
+    "idade": 33,
+    "renda_salarial": 12100.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "24420-4"
+      },
+      {
+        "referencia": "145720-4"
+      },
+      {
+        "referencia": "147266-4"
+      },
+      {
+        "referencia": "99513-4"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "nome": "Wagner Campos",
+    "idade": 51,
+    "renda_salarial": 18500.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "134491-4"
+      },
+      {
+        "referencia": "128635-4"
+      },
+      {
+        "referencia": "132956-4"
+      },
+      {
+        "referencia": "132093-4"
+      },
+      {
+        "referencia": "131564-4"
+      },
+      {
+        "referencia": "147226-4"
+      },
+      {
+        "referencia": "133310-4"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "nome": "Luciana Pedroso",
+    "idade": 40,
+    "renda_salarial": 14900.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "151295-4"
+      },
+      {
+        "referencia": "143859-4"
+      },
+      {
+        "referencia": "20939-4"
+      },
+      {
+        "referencia": "154649-4"
+      },
+      {
+        "referencia": "134306-4"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "nome": "Cleber Rodrigues",
+    "idade": 47,
+    "renda_salarial": 17200.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "146903-4"
+      },
+      {
+        "referencia": "134889-4"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "nome": "Anamaria Costa",
+    "idade": 35,
+    "renda_salarial": 13500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "149078-4"
+      },
+      {
+        "referencia": "97756-4"
+      },
+      {
+        "referencia": "131553-4"
+      },
+      {
+        "referencia": "125920-4"
+      },
+      {
+        "referencia": "99658-4"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "nome": "Fábio Queirós",
+    "idade": 44,
+    "renda_salarial": 16100.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "106618-4"
+      },
+      {
+        "referencia": "130837-4"
+      },
+      {
+        "referencia": "96258-4"
+      },
+      {
+        "referencia": "133255-4"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "nome": "Tatiana Brito",
+    "idade": 37,
+    "renda_salarial": 12800.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "126900-4"
+      },
+      {
+        "referencia": "107371-4"
+      },
+      {
+        "referencia": "150476-4"
+      },
+      {
+        "referencia": "130304-4"
+      },
+      {
+        "referencia": "95399-4"
+      },
+      {
+        "referencia": "99337-4"
+      },
+      {
+        "referencia": "134975-4"
+      },
+      {
+        "referencia": "148495-4"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "nome": "Leandro Assis",
+    "idade": 53,
+    "renda_salarial": 19300.0,
+    "tamanho_familia": 5,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "145960-4"
+      },
+      {
+        "referencia": "147485-4"
+      },
+      {
+        "referencia": "89550-4"
+      },
+      {
+        "referencia": "111323-4"
+      },
+      {
+        "referencia": "145984-4"
+      },
+      {
+        "referencia": "111435-4"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "nome": "Renata Fontes",
+    "idade": 30,
+    "renda_salarial": 11700.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 1,
+    "casas_compradas": [
+      {
+        "referencia": "153617-4"
+      },
+      {
+        "referencia": "127543-4"
+      },
+      {
+        "referencia": "151338-4"
+      },
+      {
+        "referencia": "81553-4"
+      },
+      {
+        "referencia": "128507-4"
+      },
+      {
+        "referencia": "146951-4"
+      },
+      {
+        "referencia": "127513-4"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "nome": "Gilmar Teixeira",
+    "idade": 59,
+    "renda_salarial": 18900.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "148409-4"
+      },
+      {
+        "referencia": "146999-4"
+      },
+      {
+        "referencia": "96962-4"
+      },
+      {
+        "referencia": "142537-4"
+      },
+      {
+        "referencia": "96146-4"
+      },
+      {
+        "referencia": "133760-4"
+      },
+      {
+        "referencia": "142941-4"
+      },
+      {
+        "referencia": "154710-4"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "nome": "Priscila Monteiro",
+    "idade": 41,
+    "renda_salarial": 14200.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "151295-4"
+      },
+      {
+        "referencia": "118714-4"
+      },
+      {
+        "referencia": "105657-4"
+      },
+      {
+        "referencia": "111777-4"
+      },
+      {
+        "referencia": "119881-4"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "nome": "Neto Cavalcanti",
+    "idade": 36,
+    "renda_salarial": 15700.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "134491-4"
+      },
+      {
+        "referencia": "151176-4"
+      },
+      {
+        "referencia": "110143-4"
+      },
+      {
+        "referencia": "101869-4"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "nome": "Débora Lacerda",
+    "idade": 48,
+    "renda_salarial": 17600.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "24420-4"
+      },
+      {
+        "referencia": "129896-4"
+      },
+      {
+        "referencia": "142641-4"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "nome": "Osvaldo Mendonça",
+    "idade": 62,
+    "renda_salarial": 19800.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "146903-4"
+      },
+      {
+        "referencia": "27694-4"
+      },
+      {
+        "referencia": "104551-4"
+      },
+      {
+        "referencia": "126861-4"
+      },
+      {
+        "referencia": "148958-4"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "nome": "Cristiane Peixoto",
+    "idade": 34,
+    "renda_salarial": 13000.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 2,
+    "casas_compradas": [
+      {
+        "referencia": "149078-4"
+      },
+      {
+        "referencia": "131163-4"
+      },
+      {
+        "referencia": "146342-4"
+      },
+      {
+        "referencia": "144248-4"
+      },
+      {
+        "referencia": "107561-4"
+      },
+      {
+        "referencia": "135382-4"
+      },
+      {
+        "referencia": "134473-4"
+      },
+      {
+        "referencia": "98169-4"
+      },
+      {
+        "referencia": "147207-4"
+      },
+      {
+        "referencia": "130637-4"
+      },
+      {
+        "referencia": "143155-4"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "nome": "Humberto Figueiredo",
+    "idade": 55,
+    "renda_salarial": 26500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "154654-4"
+      },
+      {
+        "referencia": "110082-4"
+      },
+      {
+        "referencia": "147148-4"
+      },
+      {
+        "referencia": "153673-4"
+      },
+      {
+        "referencia": "147662-4"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "nome": "Elaine Guimarães",
+    "idade": 49,
+    "renda_salarial": 24100.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "142989-4"
+      },
+      {
+        "referencia": "111365-4"
+      },
+      {
+        "referencia": "129703-4"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "nome": "Robson Vilar",
+    "idade": 57,
+    "renda_salarial": 34000.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "145982-4"
+      },
+      {
+        "referencia": "154042-4"
+      },
+      {
+        "referencia": "91972-4"
+      },
+      {
+        "referencia": "129095-4"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "nome": "Marcia Abreu",
+    "idade": 43,
+    "renda_salarial": 28700.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "125800-4"
+      },
+      {
+        "referencia": "130027-4"
+      },
+      {
+        "referencia": "107262-4"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "nome": "Denilson Ramos",
+    "idade": 52,
+    "renda_salarial": 32500.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "142989-4"
+      },
+      {
+        "referencia": "148189-4"
+      },
+      {
+        "referencia": "146748-4"
+      },
+      {
+        "referencia": "105075-4"
+      },
+      {
+        "referencia": "143601-4"
+      },
+      {
+        "referencia": "154189-4"
+      },
+      {
+        "referencia": "119887-4"
+      },
+      {
+        "referencia": "134353-4"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "nome": "Soraia Mendes",
+    "idade": 46,
+    "renda_salarial": 22300.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "142515-4"
+      },
+      {
+        "referencia": "119048-4"
+      },
+      {
+        "referencia": "129035-4"
+      },
+      {
+        "referencia": "127737-4"
+      },
+      {
+        "referencia": "134504-4"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "nome": "Evandro Bittencourt",
+    "idade": 61,
+    "renda_salarial": 41000.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "131651-4"
+      },
+      {
+        "referencia": "111534-4"
+      },
+      {
+        "referencia": "132078-4"
+      },
+      {
+        "referencia": "132026-4"
+      },
+      {
+        "referencia": "52833-4"
+      },
+      {
+        "referencia": "129251-4"
+      },
+      {
+        "referencia": "40261-4"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "nome": "Giovana Maciel",
+    "idade": 38,
+    "renda_salarial": 25800.0,
+    "tamanho_familia": 4,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "142989-4"
+      },
+      {
+        "referencia": "106075-4"
+      },
+      {
+        "referencia": "131505-4"
+      },
+      {
+        "referencia": "130411-4"
+      },
+      {
+        "referencia": "154673-4"
+      },
+      {
+        "referencia": "147770-4"
+      },
+      {
+        "referencia": "147207-4"
+      },
+      {
+        "referencia": "110317-4"
+      },
+      {
+        "referencia": "155042-4"
+      },
+      {
+        "referencia": "132493-4"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "nome": "Laércio Paes",
+    "idade": 64,
+    "renda_salarial": 47500.0,
+    "tamanho_familia": 2,
+    "quantidade_carros": 4,
+    "casas_compradas": [
+      {
+        "referencia": "134592-4"
+      },
+      {
+        "referencia": "144731-4"
+      },
+      {
+        "referencia": "19010-4"
+      },
+      {
+        "referencia": "154007-4"
+      },
+      {
+        "referencia": "153594-4"
+      },
+      {
+        "referencia": "106474-4"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "nome": "Fernanda Quint",
+    "idade": 44,
+    "renda_salarial": 21600.0,
+    "tamanho_familia": 3,
+    "quantidade_carros": 3,
+    "casas_compradas": [
+      {
+        "referencia": "102109-4"
+      },
+      {
+        "referencia": "153951-4"
+      },
+      {
+        "referencia": "94276-4"
+      },
+      {
+        "referencia": "128894-4"
+      },
+      {
+        "referencia": "132004-4"
+      }
+    ]
+  }
+]
